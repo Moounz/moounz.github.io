@@ -1,0 +1,205 @@
+[
+  {
+    "objectID": "proyectos/visor-slep/index.html",
+    "href": "proyectos/visor-slep/index.html",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "",
+    "text": "2026-11-24\nAl hacer clic en un establecimiento se abre su ficha. Aquí, el Liceo Antonio Varas de la Barra, de Cauquenes."
+  },
+  {
+    "objectID": "proyectos/visor-slep/index.html#en-cifras",
+    "href": "proyectos/visor-slep/index.html#en-cifras",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "En cifras",
+    "text": "En cifras\n\n  84establecimientos en la base, 72 de ellos con ubicación en el mapa\n  7fuentes públicas de MINEDUC, JUNAEB y la Agencia de Calidad\n  ~2 GBde registros por estudiante, resumidos por establecimiento\n  4scripts de prueba que revisan los datos y el resultado"
+  },
+  {
+    "objectID": "proyectos/visor-slep/index.html#contexto",
+    "href": "proyectos/visor-slep/index.html#contexto",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "Contexto",
+    "text": "Contexto\nLos datos de cada establecimiento son públicos, pero están repartidos: la matrícula en un sitio, la vulnerabilidad en otro, y la asistencia y el rendimiento en archivos con una fila por estudiante que pesan cientos de megabytes. Para saber cómo está una escuela del territorio hay que cruzar todo eso a mano."
+  },
+  {
+    "objectID": "proyectos/visor-slep/index.html#qué-hice",
+    "href": "proyectos/visor-slep/index.html#qué-hice",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "Qué hice",
+    "text": "Qué hice\n\n  \n    Extracción\n    Con Python leí las fuentes originales, entre ellas la asistencia (1,36 GB) y el\n    rendimiento (604 MB) por estudiante, y calculé los indicadores de cada\n    establecimiento.\n  \n  \n    Unión de fuentes\n    Junté todo en una sola base usando el RBD, el código que identifica a cada\n    establecimiento en todas las fuentes oficiales.\n  \n  \n    Mapa\n    Hice el mapa en R con Leaflet, dentro de Quarto. Tiene buscador por nombre o RBD\n    y queda en un solo archivo HTML que se abre sin conexión.\n  \n  \n    Revisión\n    Escribí pruebas que se corren antes y después de generar el mapa, para detectar\n    columnas faltantes o una leyenda que no coincida con los datos."
+  },
+  {
+    "objectID": "proyectos/visor-slep/index.html#decisiones-de-diseño",
+    "href": "proyectos/visor-slep/index.html#decisiones-de-diseño",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "Decisiones de diseño",
+    "text": "Decisiones de diseño\n\n\nEl tamaño de cada punto indica un tramo de matrícula y no es proporcional al número de alumnos. La matrícula va de 0 a 1.067; con tamaños proporcionales, el 53 % de los establecimientos, casi todos escuelas rurales pequeñas, se habría visto igual.\nLa desvinculación escolar solo se publica por comuna, así que en la ficha aparece en un recuadro aparte que lo dice, para que no se lea como un dato de la escuela.\nCuando el SIMCE no publica el puntaje de un curso, la ficha explica el motivo en vez de dejar el espacio en blanco.\nLos 12 establecimientos sin coordenadas, salas cuna y jardines, igual se pueden buscar y aparecen en una lista bajo el mapa."
+  },
+  {
+    "objectID": "proyectos/visor-slep/index.html#resultados",
+    "href": "proyectos/visor-slep/index.html#resultados",
+    "title": "Visor geográfico del SLEP Maule Costa",
+    "section": "Resultados",
+    "text": "Resultados\n\n\nCada establecimiento tiene una ficha con matrícula 2026 por nivel, IVE e IVM 2026, asistencia y rendimiento 2025, desvinculación de su comuna y SIMCE 2025 por curso.\nEl visor está publicado en GitHub Pages y cualquiera puede usarlo.\nSe puede actualizar con un solo comando cuando salgan datos nuevos.\n\n\n\nEs una elaboración independiente con datos públicos. No es una publicación oficial del SLEP Maule Costa ni de las instituciones que publican los datos."
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html",
+    "href": "proyectos/desafio-tep/index.html",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "",
+    "text": "2026-06-30"
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html#en-cifras",
+    "href": "proyectos/desafio-tep/index.html#en-cifras",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "En cifras",
+    "text": "En cifras\n\n  348respuestas de encuesta analizadas\n  6bases de datos unificadas\n  3territorios: Constitución, Chanco-Pelluhue y Cauquenes-Empedrado\n  4sugerencias entregadas al equipo en el informe final"
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html#contexto",
+    "href": "proyectos/desafio-tep/index.html#contexto",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "Contexto",
+    "text": "Contexto\nEl Desafío TEP acompaña a escuelas del SLEP Maule Costa con problemas graves de asistencia. Entre 2024 y 2026 el programa encuestó a los equipos líderes de esas escuelas sobre sus prácticas de uso de datos y sus creencias sobre la inasistencia. Cada territorio iba en una etapa distinta: Constitución tenía tres mediciones, Chanco y Pelluhue dos, y Cauquenes y Empedrado recién la primera.\nLas respuestas estaban en seis bases y el cuestionario había cambiado de un año a otro, así que antes de comparar nada había que unificarlas."
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html#qué-hice",
+    "href": "proyectos/desafio-tep/index.html#qué-hice",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "Qué hice",
+    "text": "Qué hice\n\n  \n    Reporte\n    Limpié y uní las seis bases en R y armé un reporte interactivo en Quarto, con la\n    evolución de cada territorio y las diferencias entre equipos directivos, docentes y\n    duplas de apoyo.\n  \n  \n    Taller\n    El 4 de junio de 2026 facilité un taller con el equipo técnico. Elegí los gráficos\n    más útiles del reporte y los fuimos leyendo en cuatro momentos: qué vemos, qué nos\n    provoca, qué relaciones aparecen y qué hay que seguir mirando.\n  \n  \n    Informe\n    Sistematicé lo que se discutió en el taller y lo contrasté con investigación sobre\n    uso de datos y mejora escolar. El resultado fueron cuatro sugerencias para el\n    acompañamiento del segundo semestre."
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html#cómo-lo-analicé",
+    "href": "proyectos/desafio-tep/index.html#cómo-lo-analicé",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "Cómo lo analicé",
+    "text": "Cómo lo analicé\n\n\nComparé solo las preguntas que se repetían en todas las mediciones (12 de prácticas y 10 de creencias), porque el cuestionario cambió entre 2024 y 2026.\nRevisé qué tan consistentes eran los índices. El de prácticas salió muy consistente (α = 0,938) y el de creencias quedó bajo lo recomendable (α = 0,619), así que lo advertí en el reporte y mostré esas preguntas una por una.\nPara cada cambio entre mediciones calculé su magnitud (d de Cohen) y no solo si era estadísticamente significativo, para distinguir los cambios que importan en la práctica."
+  },
+  {
+    "objectID": "proyectos/desafio-tep/index.html#resultados",
+    "href": "proyectos/desafio-tep/index.html#resultados",
+    "title": "Desafío TEP: del dato a la estrategia",
+    "section": "Resultados",
+    "text": "Resultados\n\n\nEntregué al equipo las bases limpias, el reporte interactivo, la presentación del taller y el informe.\nLas prácticas cambiaron más rápido que las creencias. En Chanco y Pelluhue, el acuerdo con que el nivel socioeconómico no determina la inasistencia subió de 2,2 a 4,3, en una escala de 1 a 5, entre marzo y diciembre de 2025.\nLa práctica más débil fue el análisis de datos en equipo: las escuelas tienen la información, pero no una forma ordenada de discutirla y convertirla en acciones.\nEn el taller apareció que los equipos se alarman si un estudiante falta 20 días al año, pero no si falta 2 días al mes, que es lo mismo. En el informe lo analicé como un efecto de encuadre (Kahneman y Tversky).\n\n\n\nLos datos y documentos del programa son de uso restringido, por eso aquí no aparecen el reporte, sus gráficos ni el informe. La Fundación Educacional Arauco autorizó el uso de este caso, y puedo mostrar la documentación completa en una entrevista."
+  },
+  {
+    "objectID": "index.html#proyectos",
+    "href": "index.html#proyectos",
+    "title": "Alonso Cotal",
+    "section": "Proyectos",
+    "text": "Proyectos\n\n\n\n\n\nFundación Educacional Arauco, 2026\n\n\nDesafío TEP: del dato a la estrategia\n\n\nReporte de la encuesta de prácticas y creencias del programa, taller con el equipo técnico e informe con sugerencias.\n\n\n348respuestas analizadas en 3 territorios\n\nVer proyecto: Desafío TEP: del dato a la estrategia\n\n\n\nProyecto propio, 2026\n\n\nVisor geográfico del SLEP Maule Costa\n\n\nMapa de los establecimientos del SLEP Maule Costa con una ficha de datos públicos para cada uno.\n\n\n84establecimientos, 7 fuentes públicas unidas por RBD\n\nVer proyecto: Visor geográfico del SLEP Maule Costa\n\n\n\nMINVU y Municipalidad de Talca, 2025\n\n\nGobernanza participativa del Parque Estero Piduco\n\n\nDiagnóstico del parque con una encuesta a 87 personas y diseño de un proyecto de gobernanza participativa.\n\n\n87personas encuestadas en el diagnóstico\n\nVer proyecto: Gobernanza participativa del Parque Estero Piduco\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "index.html#otros-trabajos",
+    "href": "index.html#otros-trabajos",
+    "title": "Alonso Cotal",
+    "section": "Otros trabajos",
+    "text": "Otros trabajos\n\n  \n    Informes de resultados para dos establecimientosTesina de Sociología (UCM), 2026\n    Entregué a cada uno un informe sobre cómo se relacionan sus estudiantes,\n    ordenado según su Plan de Mejoramiento Educativo, para usarlo al planificar.\n  \n  \n    La asistencia como alerta tempranaProyecto propio, 2026\n    Revisa si la asistencia permite detectar a tiempo a quienes están en riesgo de\n    repetir o de no volver al año siguiente, con datos de 3.220 estudiantes de San Vicente\n    de Tagua Tagua.\n  \n  \n    Colaboración entre escuelasProyecto propio\n    Mapa de qué escuelas de San Vicente de Tagua Tagua trabajan juntas, armado a partir\n    de lo que publican en sus redes sociales.\n  \n  \n    Data TalcaCoorganizador, 2025–2026\n    Talleres en Talca para aprender a leer y usar datos."
+  },
+  {
+    "objectID": "index.html#contacto",
+    "href": "index.html#contacto",
+    "title": "Alonso Cotal",
+    "section": "Contacto",
+    "text": "Contacto\nPuedes escribirme a alonsocotal01 at gmail dot com o por LinkedIn."
+  },
+  {
+    "objectID": "contacto.html",
+    "href": "contacto.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "Contacto\nPuedes escribirme por correo o por LinkedIn.\n\n\n  Correoalonsocotal01@gmail.com\n  LinkedInlinkedin.com/in/alonso-cotal\n  GitHubgithub.com/moounz\n  CiudadTalca, Región del Maule"
+  },
+  {
+    "objectID": "habilidades.html#áreas-de-trabajo",
+    "href": "habilidades.html#áreas-de-trabajo",
+    "title": "Habilidades y herramientas",
+    "section": "Áreas de trabajo",
+    "text": "Áreas de trabajo\n\n  \n    Acompañamiento técnico en educación\n    Apoyo a equipos de programas que acompañan escuelas: seguimiento de indicadores\n    de asistencia y trayectoria escolar, y trabajo con equipos directivos y técnicos.\n    Dónde lo hice\n    \n      Desafío TEP\n      Visor SLEP\n    \n  \n  \n    Análisis de datos\n    Limpieza y unión de bases de datos, análisis cuantitativo y cualitativo, y\n    reportes e informes para equipos que tienen que decidir con esa información.\n    Dónde lo hice\n    \n      Desafío TEP\n      Visor SLEP\n      Parque Estero Piduco\n    \n  \n  \n    Gestión pública y territorial\n    Diagnósticos territoriales con trabajo en terreno, mapeo de actores, coordinación\n    con instituciones y diseño de proyectos con indicadores y presupuesto.\n    Dónde lo hice\n    \n      Parque Estero Piduco\n    \n  \n  \n    Talleres y trabajo con equipos\n    Diseño y facilitación de talleres para que un equipo revise sus propios datos, y\n    coordinación de equipos de trabajo.\n    Dónde lo hice\n    \n      Desafío TEP\n      Parque Estero Piduco"
+  },
+  {
+    "objectID": "habilidades.html#herramientas",
+    "href": "habilidades.html#herramientas",
+    "title": "Habilidades y herramientas",
+    "section": "Herramientas",
+    "text": "Herramientas\n\n  \n    HerramientaPara qué la usoProyecto\n  \n  \n    \n      R y RStudio\n      Limpieza y análisis de bases de datos, gráficos y mapas interactivos.\n      \n        Desafío TEP\n        Visor SLEP\n      \n    \n    \n      Quarto\n      Reportes interactivos en HTML. También este sitio.\n      \n        Desafío TEP\n        Visor SLEP\n      \n    \n    \n      Python\n      Procesar archivos de datos muy grandes.\n      \n        Visor SLEP\n      \n    \n    \n      Git y GitHub\n      Guardar versiones del código y publicar en la web.\n      \n        Visor SLEP\n      \n    \n    \n      Excel\n      Bases de trabajo compartidas con equipos técnicos.\n      \n        Desafío TEP\n      \n    \n  \n\nTambién uso SPSS, QGIS, Power BI y Atlas.ti."
+  },
+  {
+    "objectID": "habilidades.html#métodos",
+    "href": "habilidades.html#métodos",
+    "title": "Habilidades y herramientas",
+    "section": "Métodos",
+    "text": "Métodos\n\n  Análisis de datos cuantitativos\n  Análisis de datos cualitativos\n  Métodos mixtos\n  Encuestas\n  Diagnóstico territorial\n  Mapeo de actores\n  Análisis de redes sociales\n  Visualización de datos\n  Facilitación de talleres"
+  },
+  {
+    "objectID": "habilidades.html#trayectoria",
+    "href": "habilidades.html#trayectoria",
+    "title": "Habilidades y herramientas",
+    "section": "Trayectoria",
+    "text": "Trayectoria\n\n  \n    Marzo a junio de 2026\n    Consultor técnico en práctica profesionalFundación Educacional Arauco\n      Apoyo al equipo del programa Desafío TEP en el SLEP Maule Costa.\n  \n  \n    Marzo a julio de 2024 y de 2026\n    AyudanteUniversidad Católica del Maule\n      Apoyo a la docencia en cursos de pregrado.\n  \n  \n    Diciembre de 2025 a abril de 2026\n    CoorganizadorData Talca\n      Talleres y actividades de alfabetización de datos.\n  \n  \n    Agosto a diciembre de 2025\n    Coordinador generalProyecto Parque Estero Piduco\n      Diagnóstico territorial y diseño de proyecto para el MINVU y la Municipalidad de Talca.\n  \n  \n    Agosto de 2024\n    EncuestadorEstudios Epistemes\n      Aplicación de encuestas en terreno."
+  },
+  {
+    "objectID": "habilidades.html#formación",
+    "href": "habilidades.html#formación",
+    "title": "Habilidades y herramientas",
+    "section": "Formación",
+    "text": "Formación\n\n  \n    2022 a 2026\n    Licenciatura en SociologíaUniversidad Católica del Maule\n      Con foco en sociología de la educación, políticas públicas y problemas territoriales.\n  \n  \n    2026\n    Uso de evidencia para la mejora educativaEducar Chile\n  \n  \n    2026\n    Introducción al análisis de redes sociales con RDOCSO, Universidad Católica del Maule\n  \n  \n    2026\n    Uso de IA en educaciónUniversidad de Las Américas"
+  },
+  {
+    "objectID": "proyectos.html",
+    "href": "proyectos.html",
+    "title": "Proyectos",
+    "section": "",
+    "text": "Proyectos\nDos proyectos en educación y uno sobre un parque urbano de Talca, de 2025 y 2026.\n\n\nLista de proyectos\n\n\n\n\n\nFundación Educacional Arauco, 2026\n\n\nDesafío TEP: del dato a la estrategia\n\n\nReporte de la encuesta de prácticas y creencias del programa, taller con el equipo técnico e informe con sugerencias.\n\n\n348respuestas analizadas en 3 territorios\n\nVer proyecto: Desafío TEP: del dato a la estrategia\n\n\n\nProyecto propio, 2026\n\n\nVisor geográfico del SLEP Maule Costa\n\n\nMapa de los establecimientos del SLEP Maule Costa con una ficha de datos públicos para cada uno.\n\n\n84establecimientos, 7 fuentes públicas unidas por RBD\n\nVer proyecto: Visor geográfico del SLEP Maule Costa\n\n\n\nMINVU y Municipalidad de Talca, 2025\n\n\nGobernanza participativa del Parque Estero Piduco\n\n\nDiagnóstico del parque con una encuesta a 87 personas y diseño de un proyecto de gobernanza participativa.\n\n\n87personas encuestadas en el diagnóstico\n\nVer proyecto: Gobernanza participativa del Parque Estero Piduco\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html",
+    "href": "proyectos/parque-piduco/index.html",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "",
+    "text": "2025-12-15"
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#en-cifras",
+    "href": "proyectos/parque-piduco/index.html#en-cifras",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "En cifras",
+    "text": "En cifras\n\n  87personas encuestadas en el diagnóstico\n  73,6 %evita algunas zonas del parque por inseguridad\n  72,9 %no participa en actividades relacionadas con el parque\n  25actores convocados en el proyecto que diseñamos"
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#contexto",
+    "href": "proyectos/parque-piduco/index.html#contexto",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "Contexto",
+    "text": "Contexto\nEl MINVU y la Municipalidad de Talca pidieron un diagnóstico del Parque Estero Piduco. Según el índice de calidad de Espinoza (2023), el parque está bien evaluado: 77,1 de 100, frente a un promedio de 62,0 en Talca. Pero los vecinos lo describen como abandonado e inseguro, y cada vez lo usan menos."
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#qué-hice",
+    "href": "proyectos/parque-piduco/index.html#qué-hice",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "Qué hice",
+    "text": "Qué hice\nEl trabajo tuvo dos partes: primero el diagnóstico en terreno y después el diseño de un proyecto a partir de lo que encontramos.\n\n  \n    Diagnóstico\n    Planificamos un diagnóstico con métodos mixtos e hicimos el trabajo en terreno,\n    que incluyó una encuesta a 87 personas sobre el uso del parque, la seguridad, la\n    participación y la relación con la municipalidad.\n  \n  \n    Análisis\n    Al analizar los resultados vimos que el problema de fondo era la forma de gestión:\n    la municipalidad decide sobre el parque sin espacios estables para escuchar a la\n    comunidad, y los vecinos no lo sienten como propio.\n  \n  \n    Proyecto\n    Diseñamos una propuesta de gobernanza participativa con objetivos, actividades,\n    indicadores, carta Gantt y presupuesto."
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#qué-encontramos",
+    "href": "proyectos/parque-piduco/index.html#qué-encontramos",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "Qué encontramos",
+    "text": "Qué encontramos\n\n\nEl 73,6 % evita zonas como los puentes, el borde del estero y el anfiteatro, por la falta de iluminación, la ausencia de vigilancia, el vandalismo y las actividades ilícitas.\nLa seguridad de noche se evaluó con 2 de 4 puntos.\nEl 72,9 % no participa en ninguna actividad relacionada con el parque, aunque varios vecinos dijeron que les gustaría capacitarse para hacerse cargo del espacio.\nLa comunidad no tiene un canal estable para influir en las decisiones municipales sobre el parque."
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#el-proyecto-que-diseñamos",
+    "href": "proyectos/parque-piduco/index.html#el-proyecto-que-diseñamos",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "El proyecto que diseñamos",
+    "text": "El proyecto que diseñamos\nLa propuesta se llama Agenda Común de Gestión Sostenible para el Parque Estero Piduco y dura 21 meses.\n\n  21meses de ejecución, en 10 actividades\n  20 + 5actores comunitarios e institucionales, elegidos entre 100 organizaciones del sector\n  6líneas de acción, con dos indicadores cada una\n  23.126habitantes de los distritos alrededor del parque\n\n\n  \n    Mapeo de actores\n    Un catastro de las organizaciones del sector para elegir a los 20 representantes\n    comunitarios, mitad hombres y mitad mujeres.\n  \n  \n    Mesa territorial\n    Cuatro sesiones para validar el diagnóstico, priorizar tres problemas y tres\n    potencialidades, y firmar una agenda con responsables, plazos y metas.\n  \n  \n    Seguimiento\n    Tres revisiones trimestrales del avance de la agenda y una evaluación final para\n    preparar la siguiente."
+  },
+  {
+    "objectID": "proyectos/parque-piduco/index.html#resultados",
+    "href": "proyectos/parque-piduco/index.html#resultados",
+    "title": "Gobernanza participativa del Parque Estero Piduco",
+    "section": "Resultados",
+    "text": "Resultados\n\n\nEl diagnóstico dejó datos concretos sobre inseguridad, uso y participación en el parque.\nEl proyecto quedó escrito completo y con metas que se pueden verificar: al menos 15 asistentes por sesión, firma de la agenda por al menos 5 de los 6 sectores y cumplimiento de al menos el 80 % de las actividades.\nEl presupuesto estimado es de $49,1 millones para los 21 meses, con financiamiento propuesto de la municipalidad.\n\n\n\nEl equipo planificó y aplicó el diagnóstico y diseñó el proyecto. Que se implemente depende de las instituciones."
+  }
+]
